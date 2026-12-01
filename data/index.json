@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T12:22:17.088Z",
-  "latestDate": "2026-11-30",
-  "latestHash": "4f1df9cefca2838795d017a3",
+  "updatedAt": "2026-12-01T19:32:43.414Z",
+  "latestDate": "2026-12-02",
+  "latestHash": "0c3bcd72b0cb69e25cd7c21d",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-02",
+      "dateBn": "২ ডিসেম্বর ২০২৬, বুধবার",
+      "hash": "0c3bcd72b0cb69e25cd7c21d",
+      "file": "data/2026-12-02.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-01T19:32:43.414Z",
+      "headlines": [
+        {
+          "id": "bn-47694437",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "সৌদি আরবে আরও চার বাংলাদেশির মৃত্যুদণ্ড কার্যকর",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-1dfc08d8",
+          "lang": "en",
+          "topic": "শাসন ও অর্থনীতি",
+          "title": "Khosru for self-regulation to ensure good governance in financial, corporate sectors",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-aa88406d",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক ও কনস্যুলার সেবা",
+          "title": "কলকাতা ও শিলিগুড়িতে বাংলাদেশের নতুন ভিসা আবেদন কেন্দ্র চালু",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-6c27f120",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Dollar rate climbs Tk1 in a week to Tk126.20 amid supply pressures",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-ca85b9ae",
+          "lang": "bn",
+          "topic": "মুক্তিযুদ্ধ ও রাজনীতি",
+          "title": "স্বাধীনতা ও মুক্তিযুদ্ধের অঙ্গীকারের বিরুদ্ধে সব আক্রমণ প্রতিরোধের ঘোষণা সিপিবির",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-8f2684ba",
+          "lang": "en",
+          "topic": "স্বাস্থ্য ও লিঙ্গ সমতা",
+          "title": "Reverse the slide in health and gender equality",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-e90c9610",
+          "lang": "bn",
+          "topic": "শাসন ও রাজনৈতিক ব্যবস্থা",
+          "title": "ত্রয়োদশ সংসদ নির্বাচন বানচালে শুধু টিকটকেই ১৮ কোটির বেশি পোস্ট করা হয়েছিল: কমিশনার সানাউল্লাহ",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-b4794e91",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Cenbank sets banking hours from 10am to 6pm, transactions until 4pm",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "dateBn": "৩০ নভেম্বর ২০২৬, সোমবার",
@@ -410,74 +478,6 @@
           "topic": "শ্রম অধিকার ও সংগঠন",
           "title": "As tea union election nears, time to rethink workers' needs and representation",
           "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "dateBn": "২৪ নভেম্বর ২০২৬, মঙ্গলবার",
-      "hash": "a21d0c48177425ab2402e785",
-      "file": "data/2026-11-24.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-24T13:03:07.984Z",
-      "headlines": [
-        {
-          "id": "bn-4d28c4a0",
-          "lang": "bn",
-          "topic": "ব্যাংক শাসন ও নিয়ন্ত্রণ",
-          "title": "স্বতন্ত্র পরিচালকদের স্বাধীনভাবে কাজের পরিবেশ থাকতে হবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-4ddd66c1",
-          "lang": "en",
-          "topic": "পরিবেশ ও নবায়নযোগ্য শক্তি",
-          "title": "New solar ordinance: Turning rooftop obligations into sustainable investment",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-0d38692a",
-          "lang": "bn",
-          "topic": "শক্তি ও প্রযুক্তি",
-          "title": "সূর্যের আলো থেকে জ্বালানি তৈরির ব্যাটারিবিহীন যন্ত্র তৈরি করেছেন বিজ্ঞানীরা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-4a0b0016",
-          "lang": "en",
-          "topic": "অন্তর্ভুক্তি ও সংস্কৃতি",
-          "title": "The Marrakesh Treaty must lead to better access to books",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-71ae9dfc",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "সরকারি প্রায় ৫০টি কারখানায় বেসরকারি বিনিয়োগ আহ্বান করা হবে: বাণিজ্যমন্ত্রী",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-86a94f4a",
-          "lang": "en",
-          "topic": "বিমান ও পরিবহন",
-          "title": "Millat orders advanced technology at airports to prevent bird strikes",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-a5d1775d",
-          "lang": "bn",
-          "topic": "রাজনীতি ও সাম্প্রদায়িকতা",
-          "title": "হিন্দুত্ববাদী সাভারকরকে নিয়ে আত্মকথায় ‘আপত্তিকর’ মন্তব্য, সোনিয়াকে আইনি নোটিশ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-71f38417",
-          "lang": "en",
-          "topic": "মিডিয়া ও প্রেস আইন",
-          "title": "Why Bangladesh needs to reform its press and publications law",
-          "source": "The Business Standard"
         }
       ]
     }
