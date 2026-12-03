@@ -1,10 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T19:32:43.414Z",
-  "latestDate": "2026-12-02",
-  "latestHash": "0c3bcd72b0cb69e25cd7c21d",
+  "updatedAt": "2026-12-03T00:34:41.150Z",
+  "latestDate": "2026-12-03",
+  "latestHash": "b39bbce3782d02af08aa371d",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-03",
+      "dateBn": "৩ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+      "hash": "b39bbce3782d02af08aa371d",
+      "file": "data/2026-12-03.json",
+      "articleCount": 5,
+      "bengaliCount": 1,
+      "englishCount": 4,
+      "generatedAt": "2026-12-03T00:34:41.150Z",
+      "headlines": [
+        {
+          "id": "bn-15c28e67",
+          "lang": "bn",
+          "topic": "সামাজিক মনোবিজ্ঞান",
+          "title": "আমি কি সত্যিই আমি—পর্ব: ২",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-fc3448ef",
+          "lang": "en",
+          "topic": "চিটাগং হিল ট্র্যাক্টস",
+          "title": "Fully implement the CHT Peace Accord",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "en-0b5da258",
+          "lang": "en",
+          "topic": "শ্রম ও শিল্প",
+          "title": "BGMEA urges factories not to carry out mass layoffs",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "en-475b523d",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Bangladesh’s quiet bull market and how to spot the next re-rating",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "en-fe18fdfc",
+          "lang": "en",
+          "topic": "অর্থনীতি ও ব্যাংকিং",
+          "title": "Banks ordered to report unremitted foreign earnings to BB",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "dateBn": "২ ডিসেম্বর ২০২৬, বুধবার",
@@ -410,74 +457,6 @@
           "topic": "জাতীয় অবকাঠামো ও শক্তি",
           "title": "Bangladesh needs to rethink how power lines cross its major rivers",
           "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "dateBn": "২৫ নভেম্বর ২০২৬, বুধবার",
-      "hash": "0ded44bc89e0abffb2e0b0d0",
-      "file": "data/2026-11-25.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-25T11:47:05.679Z",
-      "headlines": [
-        {
-          "id": "bn-4c21651f",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "চীনের প্রস্তাবিত করিডর ঢাকা–বেইজিং সম্পর্কের জন্য বিশেষভাবে গুরুত্বপূর্ণ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-000fe496",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "COP31 failed, but a weak climate deal would have been worse",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-e8aebd81",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "ট্রাম্পের শুল্কের খড়্গে আবার পড়তে যাচ্ছে ভারত",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-ecb604ed",
-          "lang": "en",
-          "topic": "শ্রম ও শিল্প নীতি",
-          "title": "Wage deal reached, but political conspiracy fuelling Gazipur labour unrest:Home minister",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-a48f3091",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "ইডটকোর নিয়ন্ত্রণমূলক শেয়ারের মালিকানা গ্রহণ করছে ওসাইরিস",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-84e84596",
-          "lang": "en",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "Bangladesh must help Rohingya survivors prepare to claim reparations",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-3d4cf982",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "ইউক্রেন-রাশিয়া যুদ্ধ কি এবার পুরো ইউরোপে ছড়িয়ে পড়বে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-c3adc6e0",
-          "lang": "en",
-          "topic": "শ্রম অধিকার ও সংগঠন",
-          "title": "As tea union election nears, time to rethink workers' needs and representation",
-          "source": "The Daily Star"
         }
       ]
     }
