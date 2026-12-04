@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:34:41.150Z",
-  "latestDate": "2026-12-03",
-  "latestHash": "b39bbce3782d02af08aa371d",
+  "updatedAt": "2026-12-04T03:58:01.404Z",
+  "latestDate": "2026-12-04",
+  "latestHash": "3f41451c4f453116b91a34f7",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-04",
+      "dateBn": "৪ ডিসেম্বর ২০২৬, শুক্রবার",
+      "hash": "3f41451c4f453116b91a34f7",
+      "file": "data/2026-12-04.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-04T03:58:01.404Z",
+      "headlines": [
+        {
+          "id": "bn-9eff1770",
+          "lang": "bn",
+          "topic": "শহর পরিকল্পনা ও বাজেট",
+          "title": "জাতীয় বাজেটে নাগরিক সমাজের প্রত্যাশা অন্তর্ভুক্তিকরণ: চট্টগ্রাম পরিপ্রেক্ষিত",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-274b301a",
+          "lang": "en",
+          "topic": "ব্যাংকিং ও আর্থিক নীতি",
+          "title": "Proposed banking reforms are a welcome move, but important gaps still remain",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-00a1c283",
+          "lang": "bn",
+          "topic": "ডিজিটাল নিরাপত্তা ও প্রস্তুতি",
+          "title": "ডিজিটাল বিশ্ব ভেঙে পড়লে কী হবে, আগাম প্রস্তুতি হিসেবে কী করতে হবে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-1f25d305",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "The three-year ‘window of opportunity’",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-5f310e4f",
+          "lang": "bn",
+          "topic": "প্রশাসন ও সরকার",
+          "title": "কিশোরগঞ্জে ডিসি, এডিসি ও ইউএনওসহ শীর্ষ পদে ১২ নারী কর্মকর্তা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-55dfedff",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Call money rates fall as weak credit demand boosts bank liquidity",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-f0f337b5",
+          "lang": "bn",
+          "topic": "রাজনৈতিক প্রক্রিয়া ও নির্বাচন",
+          "title": "মোদি ক্যারিশমা হারালেও কূটচালে যেভাবে এগিয়ে গেলেন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-e47998b9",
+          "lang": "en",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "COP31: Global deadlock, Bangladesh’s growing climate diplomacy and the road ahead",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "dateBn": "৩ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
@@ -389,74 +457,6 @@
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "How did the RMG wage board arrive at Tk 17,000?",
           "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "dateBn": "২৬ নভেম্বর ২০২৬, বৃহস্পতিবার",
-      "hash": "1bb16ff88babfe27ff076372",
-      "file": "data/2026-11-26.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-26T11:11:14.131Z",
-      "headlines": [
-        {
-          "id": "bn-ce73c473",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "যুক্তরাষ্ট্র ২৫ শতাংশ শুল্ক আরোপের প্রস্তাব ঘোষণার পর কী বলছে ভারত",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-271dc4d3",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "Healthcare should not come at the cost of financial security",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-e1029bdc",
-          "lang": "bn",
-          "topic": "স্থানীয় সরকার ও ডিজিটাল বাংলাদেশ",
-          "title": "তরুণবান্ধব নিরাপদ ডিজিটাল মাধ্যম স্থানীয় সরকারকে গতিশীল করবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-2e4542f8",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "The failure of climate leadership is a failure of gender justice, too",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-08458be6",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "যুক্তরাষ্ট্রের শুল্কনীতি বাংলাদেশের অর্থনীতির জন্য কী ঝুঁকি তৈরি করছে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-121e455f",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Why climate advocacy must move from protest to practical action",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-b70a80c4",
-          "lang": "bn",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "আইওয়ায় বিস্ফোরণ: ‘শুধু ধুপধাপ শব্দ হচ্ছিল! জানালা কেঁপে উঠছিল আর কুকুরগুলো করছিল ঘেউ ঘেউ’",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-4d72266d",
-          "lang": "en",
-          "topic": "জাতীয় অবকাঠামো ও শক্তি",
-          "title": "Bangladesh needs to rethink how power lines cross its major rivers",
-          "source": "The Business Standard"
         }
       ]
     }
