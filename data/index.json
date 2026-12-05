@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:58:01.404Z",
-  "latestDate": "2026-12-04",
-  "latestHash": "3f41451c4f453116b91a34f7",
+  "updatedAt": "2026-12-05T11:04:25.685Z",
+  "latestDate": "2026-12-05",
+  "latestHash": "d372158a75dd3575a9983197",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-05",
+      "dateBn": "৫ ডিসেম্বর ২০২৬, শনিবার",
+      "hash": "d372158a75dd3575a9983197",
+      "file": "data/2026-12-05.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-05T11:04:25.685Z",
+      "headlines": [
+        {
+          "id": "bn-c019f72f",
+          "lang": "bn",
+          "topic": "পরিবেশ ও বন্যপ্রাণী সংরক্ষণ",
+          "title": "বন্য প্রাণীর খামার ও আমদানি–রপ্তানি \nউন্মুক্ত করার উদ্যোগ, ঝুঁকি কোথায়",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-2a784dc2",
+          "lang": "en",
+          "topic": "শিক্ষা ও মানবসম্পদ",
+          "title": "National University reform must begin with a change in mindset",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-8459975e",
+          "lang": "bn",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "পোশাক সরবরাহে বিঘ্ন হবে না, ক্রেতাদের আশ্বস্ত করলেন বাণিজ্যমন্ত্রী",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-7850f2fe",
+          "lang": "en",
+          "topic": "সামাজিক পরিসংখ্যান",
+          "title": "Why do national surveys in Bangladesh fail to tell the same story?",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-f538d71e",
+          "lang": "bn",
+          "topic": "ধর্মীয় সংখ্যালঘু ও মানবাধিকার",
+          "title": "পশ্চিমবঙ্গে খ্রিষ্টানদের ওপর হামলা বাড়ছে, নানা মহলে চিঠি দিল খ্রিষ্টান সংগঠন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-4f85f5fb",
+          "lang": "en",
+          "topic": "ডিজিটাল অর্থনীতি",
+          "title": "Digital transformation or digital arbitrage?",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-ea034999",
+          "lang": "bn",
+          "topic": "বাংলাদেশের সংস্কৃতি ও শিল্প",
+          "title": "এফডিসিতে ভেঙে যাচ্ছে নভেরার ভাস্কর্য, সংরক্ষণের উদ্যোগ নেওয়ার দাবি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-8b9c13b4",
+          "lang": "en",
+          "topic": "শক্তি নীতি ও বৈদ্যুতিক",
+          "title": "Bangladesh needs smarter solar policies, not more barriers",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "dateBn": "৪ ডিসেম্বর ২০২৬, শুক্রবার",
@@ -388,74 +456,6 @@
           "lang": "en",
           "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
           "title": "Act now to curb antibiotic resistance",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "dateBn": "২৭ নভেম্বর ২০২৬, শুক্রবার",
-      "hash": "f2def9a5d3982d54f14b40e2",
-      "file": "data/2026-11-27.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-27T11:16:30.372Z",
-      "headlines": [
-        {
-          "id": "bn-59ee62ba",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "অ্যামাজন থেকে মাইক্রোসফট, ফিলিস্তিনি নিধনে ইসরায়েলের সঙ্গে কীভাবে জড়িয়ে পড়ছে মার্কিন প্রযুক্তিপ্রতিষ্ঠান",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-2bd7cd2a",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Global brands shift hundreds of millions in orders from Bangladesh to India amid unrest",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-753d63d8",
-          "lang": "bn",
-          "topic": "রাজনৈতিক ও সামাজিক সমস্যা",
-          "title": "৫ লাখ অতিথির বিয়েতে ৩০ লাখ রসগোল্লা আর ৫০ লাখ গুলাব জামুন, টাকার বৃষ্টি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-81dfcf04",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "Urgently tackle the nutrition crisis",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-6b30b98d",
-          "lang": "bn",
-          "topic": "গণমাধ্যম ও মিথ্যা তথ্য",
-          "title": "মিছিল হলো টুঙ্গিপাড়ায়, আ.লীগ প্রচার করল বনানীতে ‘মা–বোনদের’ মিছিল",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-ba9506df",
-          "lang": "en",
-          "topic": "শ্রম আইন ও মজুরি",
-          "title": "Is the wage board merely a theatre of negotiation?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-ae412565",
-          "lang": "bn",
-          "topic": "গ্রাম্য সমাজ ও সংস্কৃতি",
-          "title": "জাদুকর এসেছিল!",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-2cc1b5d6",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "How did the RMG wage board arrive at Tk 17,000?",
           "source": "The Daily Star"
         }
       ]
