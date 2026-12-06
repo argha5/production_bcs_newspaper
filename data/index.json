@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:04:25.685Z",
-  "latestDate": "2026-12-05",
-  "latestHash": "d372158a75dd3575a9983197",
+  "updatedAt": "2026-12-06T10:47:40.082Z",
+  "latestDate": "2026-12-06",
+  "latestHash": "ed997a1d0ce5fdb0969c0606",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-06",
+      "dateBn": "৬ ডিসেম্বর ২০২৬, রবিবার",
+      "hash": "ed997a1d0ce5fdb0969c0606",
+      "file": "data/2026-12-06.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-06T10:47:40.082Z",
+      "headlines": [
+        {
+          "id": "bn-9e9a4c91",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "‘ইন্ডিয়া’ তছনছ করে বিজেপির নজরে এবার ‘এক দেশ এক ভোট’",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-77c51644",
+          "lang": "en",
+          "topic": "অক্ষমতা ও সামাজিক কল্যাণ",
+          "title": "Don't fail children with disabilities",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-8fc374d0",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "আয়কর নেই, বিলাসী জীবন—দুবাইসহ আরব আমিরাতের বড় শহরে বিলিয়নিয়ার বাড়ছে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-be11f1ea",
+          "lang": "en",
+          "topic": "ভোটদান ও প্রতিবন্ধী অধিকার",
+          "title": "As the UP polls approach, the EC must remove barriers facing voters with disabilities",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-76863f5d",
+          "lang": "bn",
+          "topic": "সীমান্ত নিরাপত্তা",
+          "title": "‘অনুপ্রবেশ’ রুখতে ‘দেখামাত্র গুলি’ করতে কেন্দ্রের কাছে সুপারিশ আসামের",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-01ca184a",
+          "lang": "en",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "Turning Bangladesh's renewable potential into energy independence",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-5f3b0c2d",
+          "lang": "bn",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "মূল্যস্ফীতি ৬ শতাংশে নামিয়ে আনতে চাই: অর্থমন্ত্রী",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-8e9ba863",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Why governments must look beyond the numbers to measure prosperity",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "dateBn": "৫ ডিসেম্বর ২০২৬, শনিবার",
@@ -388,74 +456,6 @@
           "lang": "en",
           "topic": "আন্তর্জাতিক সম্পর্ক",
           "title": "The Speaker’s words mustn’t be misinterpreted to distort 1971",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "dateBn": "২৮ নভেম্বর ২০২৬, শনিবার",
-      "hash": "217798f8497d6cd4a0c11ada",
-      "file": "data/2026-11-28.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-28T10:48:55.221Z",
-      "headlines": [
-        {
-          "id": "bn-031fa4f6",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "যুদ্ধ শেষ করতে এবার ইরানের শীর্ষ নেতাদের হত্যার ছক কষছে ট্রাম্প প্রশাসন",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-b8f2d4bc",
-          "lang": "en",
-          "topic": "বাংলাদেশের জ্বালানি নীতি",
-          "title": "Bangladesh must learn to trade electricity, not just import it",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-8ec78592",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক ও পানি কূটনীতি",
-          "title": "গঙ্গাচুক্তি না হলে ভারতেরই কেন ক্ষতি বেশি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-03b4b9b7",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "Technology alone cannot bridge our mental health treatment gap",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-6dec9ff5",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "গঙ্গার পানিবণ্টন চুক্তি: মেয়াদ ফুরাচ্ছে, দরকার বিচক্ষণ কূটনীতি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-d73797bc",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Stop treating Dhaka's water as an endless resource",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-5e180ea9",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "কেন চেষ্টা করেও শহরটি জয় করতে পারেননি গ্রেট আলেকজান্ডার",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-5edf562d",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "Act now to curb antibiotic resistance",
           "source": "The Daily Star"
         }
       ]
