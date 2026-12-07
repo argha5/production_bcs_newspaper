@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T10:47:40.082Z",
-  "latestDate": "2026-12-06",
-  "latestHash": "ed997a1d0ce5fdb0969c0606",
+  "updatedAt": "2026-12-07T11:56:25.248Z",
+  "latestDate": "2026-12-07",
+  "latestHash": "2865f7c303198427a61d4281",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-07",
+      "dateBn": "৭ ডিসেম্বর ২০২৬, সোমবার",
+      "hash": "2865f7c303198427a61d4281",
+      "file": "data/2026-12-07.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-07T11:56:25.248Z",
+      "headlines": [
+        {
+          "id": "bn-53264c06",
+          "lang": "bn",
+          "topic": "স্থানীয় শাসন ও আইনশৃঙ্খলা",
+          "title": "ইউপি নির্বাচন বাধাগ্রস্ত হওয়ার শঙ্কা দেখছে না ইসি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-48d566d6",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Inflation falls to 7.97% in Nov, lowest in 52 months",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-d5b2726d",
+          "lang": "bn",
+          "topic": "পরিবেশ ও সংরক্ষণ",
+          "title": "১ লাখ সাপের চামড়া রপ্তানির চেষ্টা ও বন্য প্রাণীর খামারের বিপদ",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-37b73866",
+          "lang": "en",
+          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
+          "title": "Why is Bangladesh losing the year-round fight against dengue?",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-c7260cdc",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "বড় আকাশে এয়ারশো আয়োজন করে কিসের ইঙ্গিত দিতে চাচ্ছে চীন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-bd6eb4c8",
+          "lang": "en",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "As flood risks change, we must rethink our response",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-b8795d31",
+          "lang": "bn",
+          "topic": "সীমান্ত নিরাপত্তা ও দুর্যোগ ব্যবস্থাপনা",
+          "title": "৪৮ ঘণ্টায় ছয়বার স্থান বদল, কেএনএফের আস্তানায় যেভাবে কেটেছিল ব্যাংক কর্মকর্তার জিম্মিদশা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-6cf97664",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Must migrants be ‘good’ people to deserve a dignified return?",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "dateBn": "৬ ডিসেম্বর ২০২৬, রবিবার",
@@ -389,74 +457,6 @@
           "topic": "জননিরাপত্তা ও নিরাপত্তা",
           "title": "The growing cost of public insecurity in Bangladesh",
           "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "dateBn": "২৯ নভেম্বর ২০২৬, রবিবার",
-      "hash": "aaccb4ca46c65f2f7617a003",
-      "file": "data/2026-11-29.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-29T10:37:28.432Z",
-      "headlines": [
-        {
-          "id": "bn-3cc2b109",
-          "lang": "bn",
-          "topic": "রাজনৈতিক ব্যবস্থা ও নির্বাচন",
-          "title": "ইউপি নির্বাচনে কেউ যাতে ‘ফাউল’ করার নিয়তে মাঠে না নামেন: সিইসি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-567f27bb",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Is Bangladesh missing out on the AI boom?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-7fc76c2a",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি ও সামাজিক সমস্যা",
-          "title": "হকার উচ্ছেদ: অর্থনৈতিক ও রাজনৈতিক ঝুঁকির কথা কি ভাবছে সরকার?",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-74855d10",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Over 1 lakh MFS accounts closed, including those opened in Gopalganj, over suspicious transactions: BB",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-7bf961ab",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "উন্নয়ন কতটা মানবিক, তা কীভাবে পরিমাপ করা হবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-8db5a6a3",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Why a new Ganges treaty is needed and what must be done",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-4f071f91",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "ইলন মাস্ক কেন ‘মাগা টুপি’ খুলে ফেললেন",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-3c8fea21",
-          "lang": "en",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "The Speaker’s words mustn’t be misinterpreted to distort 1971",
-          "source": "The Daily Star"
         }
       ]
     }
