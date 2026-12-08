@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T11:56:25.248Z",
-  "latestDate": "2026-12-07",
-  "latestHash": "2865f7c303198427a61d4281",
+  "updatedAt": "2026-12-08T13:34:23.552Z",
+  "latestDate": "2026-12-08",
+  "latestHash": "f6c4590eb196a42bbbb61ecc",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-08",
+      "dateBn": "৮ ডিসেম্বর ২০২৬, মঙ্গলবার",
+      "hash": "f6c4590eb196a42bbbb61ecc",
+      "file": "data/2026-12-08.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-08T13:34:23.552Z",
+      "headlines": [
+        {
+          "id": "bn-0d7308b2",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "ভারতের নির্বাচনী মানচিত্রে মোদি–কারসাজি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-6401aa2b",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "An unclear response to Ganges treaty request",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-2825f4b1",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক বিজ্ঞান ও প্রযুক্তি",
+          "title": "রোমান স্পেস টেলিস্কোপে তোলা মহাকাশের বিস্ময়কর দৃশ্য প্রথমবারের মতো প্রকাশ্যে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-30e00f7e",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Beyond geopolitics: Why economic diplomacy matters for Bangladesh",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-a6978322",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "নেতানিয়াহুর ফোন ধরেননি ট্রাম্প, তাচ্ছিল্যের ভঙ্গিতে না করে দেন: ইসরায়েলি সংবাদমাধ্যমে প্রতিবেদন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-70b21c3b",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "What India stands to gain and lose from the Ganges treaty's expiry, and how Bangladesh can respond",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-7418865d",
+          "lang": "bn",
+          "topic": "শ্রম ও শিল্প",
+          "title": "কর্মক্ষেত্রে নারী কর্মীর মূল্যায়ন কতটুকু হচ্ছে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-bf0ea6d5",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Can Bangladesh protect its diplomatic space in a changing world order?",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "dateBn": "৭ ডিসেম্বর ২০২৬, সোমবার",
@@ -388,74 +456,6 @@
           "lang": "en",
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "Cenbank sets banking hours from 10am to 6pm, transactions until 4pm",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "dateBn": "৩০ নভেম্বর ২০২৬, সোমবার",
-      "hash": "4f1df9cefca2838795d017a3",
-      "file": "data/2026-11-30.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-11-30T12:22:17.088Z",
-      "headlines": [
-        {
-          "id": "bn-d18aa945",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "পাকিস্তানের ভুল স্বীকার করা উচিত, ভারত নিয়ে তাঁর বক্তব্য নতুন নয়",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-f9b687c7",
-          "lang": "en",
-          "topic": "সাইবার নিরাপত্তা ও আইন",
-          "title": "High Court directive on children's online safety must lead to wider reform",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-941b0d4d",
-          "lang": "bn",
-          "topic": "ডিজিটাল নিরাপত্তা ও শাসন",
-          "title": "কিশোর-কিশোরীদের অনলাইন কার্যক্রম নিয়ন্ত্রণে নতুন সুবিধা চালু করল এক্স",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-4dbb4111",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "What we can learn from China's push for green skills",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-7d71f0ec",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক ডাকসেবা",
-          "title": "সরকারি ডাকে যুক্তরাষ্ট্রে ১ কেজি পণ্য পাঠাতে খরচ ৩ হাজার টাকা, আছে ট্র্যাকিং সুবিধা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-f8a1ef52",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "How fair is the new minimum wage for garment workers?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-4350ecb9",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "রেস্তোরাঁকর্মী থেকে কংগ্রেস সদস্য নির্বাচিত ওকাসিওকে প্রেসিডেন্ট হিসেবে পেতে কি প্রস্তুত যুক্তরাষ্ট্র",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-8cd77a18",
-          "lang": "en",
-          "topic": "জননিরাপত্তা ও নিরাপত্তা",
-          "title": "The growing cost of public insecurity in Bangladesh",
           "source": "The Business Standard"
         }
       ]
