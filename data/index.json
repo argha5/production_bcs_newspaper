@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T13:34:23.552Z",
-  "latestDate": "2026-12-08",
-  "latestHash": "f6c4590eb196a42bbbb61ecc",
+  "updatedAt": "2026-12-09T15:16:32.877Z",
+  "latestDate": "2026-12-09",
+  "latestHash": "e90f0b041883bc1af3b40be8",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-09",
+      "dateBn": "৯ ডিসেম্বর ২০২৬, বুধবার",
+      "hash": "e90f0b041883bc1af3b40be8",
+      "file": "data/2026-12-09.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-09T15:16:32.877Z",
+      "headlines": [
+        {
+          "id": "bn-0c4f7435",
+          "lang": "bn",
+          "topic": "মনোবিজ্ঞান ও স্নায়ুবিজ্ঞান",
+          "title": "আত্মা কী? নোবেলজয়ী বিজ্ঞানী রজার পেনরোজের বিস্ময়কর ধারণা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-c6025b2a",
+          "lang": "en",
+          "topic": "শাসন ও দুর্নীতি",
+          "title": "Overhaul the ACC to make it effective",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-bca2901b",
+          "lang": "bn",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "সাবানের বদলে ব্যবহার হবে ফল, নেপথ্যে কাজ করছে কোন বিজ্ঞান",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-9252878e",
+          "lang": "en",
+          "topic": "মানবাধিকার ও আইন",
+          "title": "Are human rights only words on paper?",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-fee55cc1",
+          "lang": "bn",
+          "topic": "প্রযুক্তি ও সাইবার নিরাপত্তা",
+          "title": "ক্লড এআই মডেলের নিরাপত্তাব্যবস্থা জোরদার করল অ্যানথ্রপিক, কেন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-e5635cc3",
+          "lang": "en",
+          "topic": "উদ্যোগ ও শিল্প",
+          "title": "Govt to work towards preferential opportunities for domestic industries in public procurement",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-6917adb0",
+          "lang": "bn",
+          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
+          "title": "হাসপাতালের বিল দিতে না পারায় সদ্যোজাত শিশুকে বিক্রি করে দিল কর্তৃপক্ষ",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-a3a5bdf5",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Microcredit regulatory body sets loan ceilings of Tk50 lakh for small manufacturing enterprises",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "dateBn": "৮ ডিসেম্বর ২০২৬, মঙ্গলবার",
@@ -388,74 +456,6 @@
           "lang": "en",
           "topic": "অর্থনীতি ও ব্যাংকিং",
           "title": "Banks ordered to report unremitted foreign earnings to BB",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "dateBn": "২ ডিসেম্বর ২০২৬, বুধবার",
-      "hash": "0c3bcd72b0cb69e25cd7c21d",
-      "file": "data/2026-12-02.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-01T19:32:43.414Z",
-      "headlines": [
-        {
-          "id": "bn-47694437",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "সৌদি আরবে আরও চার বাংলাদেশির মৃত্যুদণ্ড কার্যকর",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-1dfc08d8",
-          "lang": "en",
-          "topic": "শাসন ও অর্থনীতি",
-          "title": "Khosru for self-regulation to ensure good governance in financial, corporate sectors",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-aa88406d",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক ও কনস্যুলার সেবা",
-          "title": "কলকাতা ও শিলিগুড়িতে বাংলাদেশের নতুন ভিসা আবেদন কেন্দ্র চালু",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-6c27f120",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Dollar rate climbs Tk1 in a week to Tk126.20 amid supply pressures",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-ca85b9ae",
-          "lang": "bn",
-          "topic": "মুক্তিযুদ্ধ ও রাজনীতি",
-          "title": "স্বাধীনতা ও মুক্তিযুদ্ধের অঙ্গীকারের বিরুদ্ধে সব আক্রমণ প্রতিরোধের ঘোষণা সিপিবির",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-8f2684ba",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও লিঙ্গ সমতা",
-          "title": "Reverse the slide in health and gender equality",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-e90c9610",
-          "lang": "bn",
-          "topic": "শাসন ও রাজনৈতিক ব্যবস্থা",
-          "title": "ত্রয়োদশ সংসদ নির্বাচন বানচালে শুধু টিকটকেই ১৮ কোটির বেশি পোস্ট করা হয়েছিল: কমিশনার সানাউল্লাহ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-b4794e91",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Cenbank sets banking hours from 10am to 6pm, transactions until 4pm",
           "source": "The Business Standard"
         }
       ]
