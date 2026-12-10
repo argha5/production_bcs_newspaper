@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T22:54:52.379Z",
-  "latestDate": "2026-12-10",
-  "latestHash": "a875ae6b563419b0203e6798",
+  "updatedAt": "2026-12-10T19:24:27.077Z",
+  "latestDate": "2026-12-11",
+  "latestHash": "8251c6761da38a6859ef6712",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-11",
+      "dateBn": "১১ ডিসেম্বর ২০২৬, শুক্রবার",
+      "hash": "8251c6761da38a6859ef6712",
+      "file": "data/2026-12-11.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-10T19:24:27.077Z",
+      "headlines": [
+        {
+          "id": "bn-9ab6ea3e",
+          "lang": "bn",
+          "topic": "কর ও আর্থিক নীতি",
+          "title": "ভর্তুকি বা নগদ প্রণোদনা এখন থেকে আয় হিসেবে গণ্য হবে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-54518a41",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Are we hearing the cries of Gazan children?",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-d65de4f0",
+          "lang": "bn",
+          "topic": "বাংলাদেশের অর্থনীতি ও শিল্প",
+          "title": "ওষুধ রপ্তানিতে ৫ বছরে ৫ বিলিয়ন ডলারের লক্ষ্য অর্জনে লাগবে ১৫ বছর",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-9d804675",
+          "lang": "en",
+          "topic": "পরিচয়পত্র ও অধিকার",
+          "title": "Do not let lack of official IDs deny citizens their fundamental rights",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-cef23ed6",
+          "lang": "bn",
+          "topic": "আইন ও মানবাধিকার",
+          "title": "রাষ্ট্রীয় মানবাধিকার লঙ্ঘন ও দায়মুক্তির সংস্কৃতি: বিচার বিভাগীয় ও আধা-বিচার বিভাগীয় ব্যর্থতার চিত্র",
+          "source": "দ্য বিজনেস স্ট্যান্ডার্ড বাংলা"
+        },
+        {
+          "id": "en-03eb45db",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Govt responds to Moody's banking report with 15-point reform agenda",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-16882769",
+          "lang": "bn",
+          "topic": "কৃষি ও অর্থনীতি",
+          "title": "‘খেতের ধানের সঙ্গে তো কারও শত্রুতা নাই, ধান কেন পুড়াইল’",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-f0730ef9",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "High interest rates hurt businesses, but big firms shun capital market: Finance minister",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "dateBn": "১০ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
@@ -410,74 +478,6 @@
           "topic": "শক্তি নীতি ও বৈদ্যুতিক",
           "title": "Bangladesh needs smarter solar policies, not more barriers",
           "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "dateBn": "৪ ডিসেম্বর ২০২৬, শুক্রবার",
-      "hash": "3f41451c4f453116b91a34f7",
-      "file": "data/2026-12-04.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-04T03:58:01.404Z",
-      "headlines": [
-        {
-          "id": "bn-9eff1770",
-          "lang": "bn",
-          "topic": "শহর পরিকল্পনা ও বাজেট",
-          "title": "জাতীয় বাজেটে নাগরিক সমাজের প্রত্যাশা অন্তর্ভুক্তিকরণ: চট্টগ্রাম পরিপ্রেক্ষিত",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-274b301a",
-          "lang": "en",
-          "topic": "ব্যাংকিং ও আর্থিক নীতি",
-          "title": "Proposed banking reforms are a welcome move, but important gaps still remain",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-00a1c283",
-          "lang": "bn",
-          "topic": "ডিজিটাল নিরাপত্তা ও প্রস্তুতি",
-          "title": "ডিজিটাল বিশ্ব ভেঙে পড়লে কী হবে, আগাম প্রস্তুতি হিসেবে কী করতে হবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-1f25d305",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "The three-year ‘window of opportunity’",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-5f310e4f",
-          "lang": "bn",
-          "topic": "প্রশাসন ও সরকার",
-          "title": "কিশোরগঞ্জে ডিসি, এডিসি ও ইউএনওসহ শীর্ষ পদে ১২ নারী কর্মকর্তা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-55dfedff",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Call money rates fall as weak credit demand boosts bank liquidity",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-f0f337b5",
-          "lang": "bn",
-          "topic": "রাজনৈতিক প্রক্রিয়া ও নির্বাচন",
-          "title": "মোদি ক্যারিশমা হারালেও কূটচালে যেভাবে এগিয়ে গেলেন",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-e47998b9",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "COP31: Global deadlock, Bangladesh’s growing climate diplomacy and the road ahead",
-          "source": "The Business Standard"
         }
       ]
     }
