@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T18:45:45.644Z",
-  "latestDate": "2026-12-15",
-  "latestHash": "6ae49c61a17e80869732b96e",
+  "updatedAt": "2026-12-15T21:56:20.972Z",
+  "latestDate": "2026-12-16",
+  "latestHash": "1f37b7a729d753b3dbd034c9",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-16",
+      "dateBn": "১৬ ডিসেম্বর ২০২৬, বুধবার",
+      "hash": "1f37b7a729d753b3dbd034c9",
+      "file": "data/2026-12-16.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-15T21:56:20.972Z",
+      "headlines": [
+        {
+          "id": "bn-046e8415",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক ও জলবায়ু",
+          "title": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-5806a30c",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Banks directed not to include service charges in import costs",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-8d2352b5",
+          "lang": "bn",
+          "topic": "বাংলাদেশের ইতিহাস",
+          "title": "ফিরে এল লাল-সবুজ পতাকা পাওয়ার দিন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-37857595",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Banks allowed to centralise foreign currency transactions through CPCs",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-c1d3988e",
+          "lang": "bn",
+          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
+          "title": "কৃষক-কৃষিশ্রমিকদের সুরক্ষা ও ক্যানসারসহ গুরুতর রোগ প্রতিরোধে ব্যবস্থা গ্রহণে ব্যর্থতা প্রশ্নে রুল",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-4544afa0",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "External buffers remain steady, but tax shortfall and weak credit weigh on economy: MCCI",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-5dd56061",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক ও নিরাপত্তা",
+          "title": "সস্তা ড্রোনের বিস্তারে বিশ্বে বাড়ছে সংঘাত: এসিএলইডির প্রতিবেদন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-6fd225e0",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Bangladesh Bank tells money changers to follow dollar pricing cap",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "dateBn": "১৫ ডিসেম্বর ২০২৬, মঙ্গলবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "Shipping ministry withdraws proposal to appoint foreign operator for Matarbari port",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "dateBn": "৯ ডিসেম্বর ২০২৬, বুধবার",
-      "hash": "e90f0b041883bc1af3b40be8",
-      "file": "data/2026-12-09.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-09T15:16:32.877Z",
-      "headlines": [
-        {
-          "id": "bn-0c4f7435",
-          "lang": "bn",
-          "topic": "মনোবিজ্ঞান ও স্নায়ুবিজ্ঞান",
-          "title": "আত্মা কী? নোবেলজয়ী বিজ্ঞানী রজার পেনরোজের বিস্ময়কর ধারণা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-c6025b2a",
-          "lang": "en",
-          "topic": "শাসন ও দুর্নীতি",
-          "title": "Overhaul the ACC to make it effective",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-bca2901b",
-          "lang": "bn",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "সাবানের বদলে ব্যবহার হবে ফল, নেপথ্যে কাজ করছে কোন বিজ্ঞান",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-9252878e",
-          "lang": "en",
-          "topic": "মানবাধিকার ও আইন",
-          "title": "Are human rights only words on paper?",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-fee55cc1",
-          "lang": "bn",
-          "topic": "প্রযুক্তি ও সাইবার নিরাপত্তা",
-          "title": "ক্লড এআই মডেলের নিরাপত্তাব্যবস্থা জোরদার করল অ্যানথ্রপিক, কেন",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-e5635cc3",
-          "lang": "en",
-          "topic": "উদ্যোগ ও শিল্প",
-          "title": "Govt to work towards preferential opportunities for domestic industries in public procurement",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-6917adb0",
-          "lang": "bn",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "হাসপাতালের বিল দিতে না পারায় সদ্যোজাত শিশুকে বিক্রি করে দিল কর্তৃপক্ষ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-a3a5bdf5",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Microcredit regulatory body sets loan ceilings of Tk50 lakh for small manufacturing enterprises",
           "source": "The Business Standard"
         }
       ]
