@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T21:56:20.972Z",
-  "latestDate": "2026-12-16",
-  "latestHash": "1f37b7a729d753b3dbd034c9",
+  "updatedAt": "2026-12-17T08:57:26.004Z",
+  "latestDate": "2026-12-17",
+  "latestHash": "58c0318d4b81c18fbe813aa7",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-17",
+      "dateBn": "১৭ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+      "hash": "58c0318d4b81c18fbe813aa7",
+      "file": "data/2026-12-17.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-17T08:57:26.004Z",
+      "headlines": [
+        {
+          "id": "bn-4e5ad074",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক বাণিজ্য",
+          "title": "ইইউর সঙ্গে মুক্ত বাণিজ্য চুক্তি, পোশাক, চামড়াসহ যেসব খাতে শুল্কসুবিধা পাবে ভারত",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-570fb340",
+          "lang": "en",
+          "topic": "সৃজনশীল অর্থনীতি",
+          "title": "Beyond job creation, our creative economy must secure artistes’ livelihoods",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-2fd46dec",
+          "lang": "bn",
+          "topic": "সামাজিক সমস্যা",
+          "title": "আসামে ‘মিয়া খেদাও’ আন্দোলনের নামে মুসলিমদের উচ্ছেদ করছে বিজেপি সরকার",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-4c813749",
+          "lang": "en",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "Bangladesh cannot achieve a just transition without green skills",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-045e8f5a",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক অর্থনীতি",
+          "title": "পুরোনো ঋণ কর্মসূচি বাদ, নতুন ঋণের আলোচনা করতে জানুয়ারিতে আসছে আইএমএফ মিশন",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-17af5591",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "BRTC must stop wasting public money",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-f1682787",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "ইরাকি কুর্দিস্তান কি ভেঙে যাবে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-51fcd6bb",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Delayed reforms keep Bangladesh trapped in slow growth",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "dateBn": "১৬ ডিসেম্বর ২০২৬, বুধবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "High interest rates hurt businesses, but big firms shun capital market: Finance minister",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "dateBn": "১০ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
-      "hash": "a875ae6b563419b0203e6798",
-      "file": "data/2026-12-10.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-09T22:54:52.379Z",
-      "headlines": [
-        {
-          "id": "bn-16fc4838",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "চীনের জেটচালিত যে ড্রোনের উত্থান তাইওয়ান যুদ্ধের সমীকরণকে জটিল করে তুলছে",
-          "source": "দ্য বিজনেস স্ট্যান্ডার্ড বাংলা"
-        },
-        {
-          "id": "en-e82b1d86",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Bangladesh gains US apparel market share as imports from China, India decline",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-c0763db4",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "ট্রাম্প প্রশাসন চায় না ইউক্রেন যুদ্ধে জিতুক: জেলেনস্কি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-a696bde8",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Banks reluctant to disburse BB's low-interest export funds: Business leaders",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-2f5b321d",
-          "lang": "bn",
-          "topic": "বাংলাদেশের রাজনীতি ও প্রশাসন",
-          "title": "শহীদ বুদ্ধিজীবী ও বিজয় দিবস ঘিরে ঢাকা মহানগরে নিরাপত্তা জোরদার করবে ডিএমপি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-52e2e637",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Intraday trading: Liquidity boost or fresh source of market risks?",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-27169be9",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "বিশ্বের মোট ঋণ ৩৭২ ট্রিলিয়ন ডলার, বাংলাদেশের জিডিপির ৭৪৩ গুণ বড়",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-48a6fb67",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Shipping ministry withdraws proposal to appoint foreign operator for Matarbari port",
           "source": "The Business Standard"
         }
       ]
