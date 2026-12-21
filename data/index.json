@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:28:08.376Z",
-  "latestDate": "2026-12-20",
-  "latestHash": "5c790e27caa1087dc8f1adbc",
+  "updatedAt": "2026-12-21T09:30:29.176Z",
+  "latestDate": "2026-12-21",
+  "latestHash": "b36799cffc5371da9cead3ae",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-21",
+      "dateBn": "২১ ডিসেম্বর ২০২৬, সোমবার",
+      "hash": "b36799cffc5371da9cead3ae",
+      "file": "data/2026-12-21.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-21T09:30:29.176Z",
+      "headlines": [
+        {
+          "id": "bn-63ea0620",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "ফ্রান্স, ভারত, যুক্তরাজ্যসহ দেশে দেশে সাইবার হামলা, ঝুঁকিতে বিশ্ব আর্থিক ব্যবস্থা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-6588da0f",
+          "lang": "en",
+          "topic": "উদ্ভাবন ও গবেষণা",
+          "title": "What happens after research grants end in Bangladesh?",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-bb693cd9",
+          "lang": "bn",
+          "topic": "সাইবার আর্থিক জালিয়াতি",
+          "title": "১১০০ লেনদেনের মাধ্যমে এক ব্যাংক থেকে চুরি হলো ৯২ কোটি রুপি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-fa701c59",
+          "lang": "en",
+          "topic": "শহুরে শ্রম ও লিঙ্গ",
+          "title": "The state must ensure women vendors' safety on the streets",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-3edb39c4",
+          "lang": "bn",
+          "topic": "ব্যাংকিং ও তথ্যপ্রযুক্তি",
+          "title": "গ্রাহকের অর্থ চুরি হলে ব্যাংকই তা ফেরত দেবে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-9880ce64",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Our workforce must be future-ready",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-7b7b5e53",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "রক্ষণশীলদের সম্মেলনে বক্তৃতা করতে গিয়ে দুয়োধ্বনি ও বাধার মুখে পড়লেন জেডি ভ্যান্স",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-b88c8280",
+          "lang": "en",
+          "topic": "আইন ও বিচার ব্যবস্থা",
+          "title": "Undermining judicial independence can never be acceptable",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "dateBn": "২০ ডিসেম্বর ২০২৬, রবিবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "dateBn": "১৪ ডিসেম্বর ২০২৬, সোমবার",
-      "hash": "873c1254cd381eba3b0aba13",
-      "file": "data/2026-12-14.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-13T18:54:45.677Z",
-      "headlines": [
-        {
-          "id": "bn-337e9563",
-          "lang": "bn",
-          "topic": "রাজনৈতিক দল ও শাসন",
-          "title": "জামায়াতের গঠনতন্ত্রে যুক্ত হচ্ছে ‘উপদেষ্টা পরিষদ’",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-ab40748b",
-          "lang": "en",
-          "topic": "পেশাগত প্রশিক্ষণ",
-          "title": "If AI does the junior’s work, who trains tomorrow’s experts?",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-e160e72d",
-          "lang": "bn",
-          "topic": "বিমানবন্দরের সেবা ও অবকাঠামো",
-          "title": "চেক-ইন থেকে বোর্ডিং: নতুন টার্মিনালে সেবা কেমন হবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-fee66ff9",
-          "lang": "en",
-          "topic": "সামাজিক ন্যায়বিচার ও অধিকার",
-          "title": "20 years of CRPD: Where are the jobs for persons with disabilities?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-2f64e490",
-          "lang": "bn",
-          "topic": "জাতীয় সংসদ নির্বাচন",
-          "title": "তারেক রহমানকে ‘প্রাণের স্পন্দন’ বললেন শাহজাহান চৌধুরী, নির্বাচনের প্রশংসায় অস্বস্তিতে জামায়াত",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-9946b1bf",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Project approval is not development. Successful implementation is the true test of state capacity",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-ba03e347",
-          "lang": "bn",
-          "topic": "অর্থনীতি ও শ্রমবাজার",
-          "title": "প্রবাসী কর্মীদের ৭০ শতাংশই অদক্ষ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-8df1ff52",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Key economic indexes moving in positive direction: Khosru",
           "source": "The Business Standard"
         }
       ]
