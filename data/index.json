@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:30:29.176Z",
-  "latestDate": "2026-12-21",
-  "latestHash": "b36799cffc5371da9cead3ae",
+  "updatedAt": "2026-12-22T09:14:41.859Z",
+  "latestDate": "2026-12-22",
+  "latestHash": "5fba6fb1df84420fa5688ae5",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-22",
+      "dateBn": "২২ ডিসেম্বর ২০২৬, মঙ্গলবার",
+      "hash": "5fba6fb1df84420fa5688ae5",
+      "file": "data/2026-12-22.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-22T09:14:41.859Z",
+      "headlines": [
+        {
+          "id": "bn-55f7ab5a",
+          "lang": "bn",
+          "topic": "সাইবার নিরাপত্তা",
+          "title": "ব্যাংকে সাইবার হামলার সমাধান কি কেবল ‘সার্ভার ডাউন’",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-784c9457",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "For inclusive development in Bangladesh, bank credits must flow beyond big cities",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-c4ccca0a",
+          "lang": "bn",
+          "topic": "ডিজিটাল অর্থনীতি ও সাইবার নিরাপত্তা",
+          "title": "এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-2ba2651c",
+          "lang": "en",
+          "topic": "স্থানীয় সরকার",
+          "title": "Local elections must lead to genuine autonomy",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-8d3b9334",
+          "lang": "bn",
+          "topic": "অভিবাসন ও নাগরিকত্ব",
+          "title": "অভিনেতা ইমরানের মতো বিদেশিরা আর ভারতে বিক্ষোভ করতে পারবেন না",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-20362795",
+          "lang": "en",
+          "topic": "সামাজিক ন্যায়বিচার",
+          "title": "What is holding up justice for Dipu Chandra Das?",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-68eab972",
+          "lang": "bn",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "সুন্দরবন: অভয়ারণ্যের সীমানা পুনর্বিবেচনা করা কেন জরুরি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-20ead1fe",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Is Bangladesh ready to navigate a changing world?",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "dateBn": "২১ ডিসেম্বর ২০২৬, সোমবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "বাংলাদেশের অর্থনীতি",
           "title": "Bangladesh Bank tells money changers to follow dollar pricing cap",
-          "source": "The Business Standard"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "dateBn": "১৫ ডিসেম্বর ২০২৬, মঙ্গলবার",
-      "hash": "6ae49c61a17e80869732b96e",
-      "file": "data/2026-12-15.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-14T18:45:45.644Z",
-      "headlines": [
-        {
-          "id": "bn-aa208611",
-          "lang": "bn",
-          "topic": "প্রযুক্তি ও সমাজ",
-          "title": "বাংলাদেশে কর্মক্ষম প্রাপ্তবয়স্কদের মধ্যে এআইয়ের ব্যবহারকারী প্রায় ৮ শতাংশ, ভারতে ১৭ শতাংশের বেশি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-514530e3",
-          "lang": "en",
-          "topic": "শ্রম আইন ও অধিকার",
-          "title": "RMG workers must not suffer for speaking up",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-569b030c",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক ও সাইবার নিরাপত্তা",
-          "title": "নাসাসহ ৮০ মার্কিন সংস্থায় এআই-চালিত সাইবার হামলা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-3a73c843",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Bangladesh’s solar boom must come with a waste management plan",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-bae4374f",
-          "lang": "bn",
-          "topic": "রাজনীতি ও ধর্মীয় সম্পর্ক",
-          "title": "ভারতের মুসলিমদের আবার ‘কাঠমোল্লা’ বলে আক্রমণ করলেন অমিত শাহ",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-b80814f9",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Govt waives import duties, taxes on waste-to-energy equipment for three years",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-519f0624",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "ভর্তুকির চাপে কমছে উন্নয়ন ব্যয়, আগামী অর্থবছর হবে ৯ মাসের",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-e3cab452",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains",
           "source": "The Business Standard"
         }
       ]
