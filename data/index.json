@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T09:17:17.449Z",
-  "latestDate": "2026-12-27",
-  "latestHash": "f76e5e7babe042b4b3df793e",
+  "updatedAt": "2026-12-28T10:05:12.048Z",
+  "latestDate": "2026-12-28",
+  "latestHash": "2c3fdce2b49c4a2d03b4f18e",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-28",
+      "dateBn": "২৮ ডিসেম্বর ২০২৬, সোমবার",
+      "hash": "2c3fdce2b49c4a2d03b4f18e",
+      "file": "data/2026-12-28.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-28T10:05:12.048Z",
+      "headlines": [
+        {
+          "id": "bn-33ddd7b1",
+          "lang": "bn",
+          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
+          "title": "মার্কিন জ্বালানি অবরোধের মধ্যেই নিজস্ব প্রযুক্তিতে আলঝেইমারের ওষুধ আনল কিউবা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-9b624257",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "A tumultuous year for banking, and the concerns ahead",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-940419ea",
+          "lang": "bn",
+          "topic": "আইনশৃঙ্খলা ও নিরাপত্তা",
+          "title": "রাজধানীর নিরাপত্তা জোরদার, সক্রিয় বিএনপির নেতা–কর্মীরাও",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-cc1bf627",
+          "lang": "en",
+          "topic": "রাজনৈতিক ইতিহাস",
+          "title": "The man who raised the flag: Remembering the many lives of ASM Abdur Rob",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-5a5056e6",
+          "lang": "bn",
+          "topic": "বীমা ও অর্থনীতি",
+          "title": "জীবন বীমা করপোরেশনে বেতন–ভাতা ও বোনাস নিয়মে পরিবর্তন, পরিবর্তনগুলো কী",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-a7e7ab4f",
+          "lang": "en",
+          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
+          "title": "Bangladesh needs a lasting framework for adolescent SRHR support",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-f6f0e4cc",
+          "lang": "bn",
+          "topic": "বাংলাদেশের রাজনীতি ও স্থিতিশীলতা",
+          "title": "উত্তরায় হেফাজতে ইসলামের বিক্ষোভ সমাবেশ, শেখ হাসিনার ফাঁসির রায় কার্যকরের দাবি",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-53ae0f7f",
+          "lang": "en",
+          "topic": "শিক্ষা ও মানসিক স্বাস্থ্য",
+          "title": "The race for grades comes at the cost of our children",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "dateBn": "২৭ ডিসেম্বর ২০২৬, রবিবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "আন্তর্জাতিক সম্পর্ক",
           "title": "Is Bangladesh ready to navigate a changing world?",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "dateBn": "২১ ডিসেম্বর ২০২৬, সোমবার",
-      "hash": "b36799cffc5371da9cead3ae",
-      "file": "data/2026-12-21.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-21T09:30:29.176Z",
-      "headlines": [
-        {
-          "id": "bn-63ea0620",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "ফ্রান্স, ভারত, যুক্তরাজ্যসহ দেশে দেশে সাইবার হামলা, ঝুঁকিতে বিশ্ব আর্থিক ব্যবস্থা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-6588da0f",
-          "lang": "en",
-          "topic": "উদ্ভাবন ও গবেষণা",
-          "title": "What happens after research grants end in Bangladesh?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-bb693cd9",
-          "lang": "bn",
-          "topic": "সাইবার আর্থিক জালিয়াতি",
-          "title": "১১০০ লেনদেনের মাধ্যমে এক ব্যাংক থেকে চুরি হলো ৯২ কোটি রুপি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-fa701c59",
-          "lang": "en",
-          "topic": "শহুরে শ্রম ও লিঙ্গ",
-          "title": "The state must ensure women vendors' safety on the streets",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-3edb39c4",
-          "lang": "bn",
-          "topic": "ব্যাংকিং ও তথ্যপ্রযুক্তি",
-          "title": "গ্রাহকের অর্থ চুরি হলে ব্যাংকই তা ফেরত দেবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-9880ce64",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Our workforce must be future-ready",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-7b7b5e53",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "রক্ষণশীলদের সম্মেলনে বক্তৃতা করতে গিয়ে দুয়োধ্বনি ও বাধার মুখে পড়লেন জেডি ভ্যান্স",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-b88c8280",
-          "lang": "en",
-          "topic": "আইন ও বিচার ব্যবস্থা",
-          "title": "Undermining judicial independence can never be acceptable",
           "source": "The Daily Star"
         }
       ]
