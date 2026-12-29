@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:05:12.048Z",
-  "latestDate": "2026-12-28",
-  "latestHash": "2c3fdce2b49c4a2d03b4f18e",
+  "updatedAt": "2026-12-29T09:51:55.531Z",
+  "latestDate": "2026-12-29",
+  "latestHash": "19ca7e4cf843dc17488d3be5",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-29",
+      "dateBn": "২৯ ডিসেম্বর ২০২৬, মঙ্গলবার",
+      "hash": "19ca7e4cf843dc17488d3be5",
+      "file": "data/2026-12-29.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-29T09:51:55.531Z",
+      "headlines": [
+        {
+          "id": "bn-aa722e15",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "‘নির্বাচনের মধ্য দিয়ে গঠিত সরকারকে সরাসরি চ্যালেঞ্জ করছে ভারত’",
+          "source": "দ্য বিজনেস স্ট্যান্ডার্ড বাংলা"
+        },
+        {
+          "id": "en-bf174e7f",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "We must put national interests above narrow politics",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-16b69a1d",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "বেনাপোলে সকালে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-559d3918",
+          "lang": "en",
+          "topic": "শিক্ষা ও বিশ্ববিদ্যালয়",
+          "title": "Public university recruitment must be free from political favouritism",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-fde56afa",
+          "lang": "bn",
+          "topic": "গণিত ও যুক্তি",
+          "title": "প্রাথমিক বৃত্তি পরীক্ষা ২০২৬। গণিতের ২০টি শূন্যস্থান, সঠিক উত্তর দিয়ে পূরণ করো",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-27813c7f",
+          "lang": "en",
+          "topic": "স্বাস্থ্য ও জলবায়ু",
+          "title": "Why Bangladesh must put healthcare continuity at the heart of climate resilience",
+          "source": "The Business Standard"
+        },
+        {
+          "id": "bn-412177cd",
+          "lang": "bn",
+          "topic": "জনসংখ্যা ও পরিবার পরিকল্পনা",
+          "title": "পরিবার পরিকল্পনা: লক্ষ্য কি শুধু জন্মহার কমানো",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-42defe92",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "The unfinished revolution of the Bengali mind",
+          "source": "The Business Standard"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "dateBn": "২৮ ডিসেম্বর ২০২৬, সোমবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "শিক্ষা ও প্রযুক্তি",
           "title": "How technology can bring students back to the classroom",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "dateBn": "২২ ডিসেম্বর ২০২৬, মঙ্গলবার",
-      "hash": "5fba6fb1df84420fa5688ae5",
-      "file": "data/2026-12-22.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-22T09:14:41.859Z",
-      "headlines": [
-        {
-          "id": "bn-55f7ab5a",
-          "lang": "bn",
-          "topic": "সাইবার নিরাপত্তা",
-          "title": "ব্যাংকে সাইবার হামলার সমাধান কি কেবল ‘সার্ভার ডাউন’",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-784c9457",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "For inclusive development in Bangladesh, bank credits must flow beyond big cities",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-c4ccca0a",
-          "lang": "bn",
-          "topic": "ডিজিটাল অর্থনীতি ও সাইবার নিরাপত্তা",
-          "title": "এআই কি ভেঙে ফেলতে পারবে ব্যাংকে রাখা আপনার টাকার নিরাপত্তার তালা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-2ba2651c",
-          "lang": "en",
-          "topic": "স্থানীয় সরকার",
-          "title": "Local elections must lead to genuine autonomy",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-8d3b9334",
-          "lang": "bn",
-          "topic": "অভিবাসন ও নাগরিকত্ব",
-          "title": "অভিনেতা ইমরানের মতো বিদেশিরা আর ভারতে বিক্ষোভ করতে পারবেন না",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-20362795",
-          "lang": "en",
-          "topic": "সামাজিক ন্যায়বিচার",
-          "title": "What is holding up justice for Dipu Chandra Das?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-68eab972",
-          "lang": "bn",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "সুন্দরবন: অভয়ারণ্যের সীমানা পুনর্বিবেচনা করা কেন জরুরি",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-20ead1fe",
-          "lang": "en",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "Is Bangladesh ready to navigate a changing world?",
           "source": "The Daily Star"
         }
       ]
