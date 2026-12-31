@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:42:57.669Z",
-  "latestDate": "2026-12-30",
-  "latestHash": "759a413ae413d5ed1eefccd9",
+  "updatedAt": "2026-12-31T09:47:20.577Z",
+  "latestDate": "2026-12-31",
+  "latestHash": "9712f00fc4dffd5b1346c1c0",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2026-12-31",
+      "dateBn": "৩১ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
+      "hash": "9712f00fc4dffd5b1346c1c0",
+      "file": "data/2026-12-31.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2026-12-31T09:47:20.577Z",
+      "headlines": [
+        {
+          "id": "bn-45dba535",
+          "lang": "bn",
+          "topic": "পরিবেশ ও জৈববৈচিত্র্য",
+          "title": "কাউ ওকরার ফুল ও ফল",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-905c863b",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "Hasina’s theatrics and India’s strategic blunder: What happened and what’s next",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-21da96d4",
+          "lang": "bn",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "অর্থনীতিতে স্বস্তি ফিরল, নাকি সংকট শুধু পিছিয়ে গেল",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-f6e7625c",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "Khaleda Zia and the daughters who grew up",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-bcc8c141",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "মার্কিন সাম্রাজ্যবাদের কাছে মাথা নত করব না: কিউবার প্রেসিডেন্ট",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-9a9c61af",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "We must turn economic stabilisation into recovery in 2027",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-391f5416",
+          "lang": "bn",
+          "topic": "বাংলাদেশের রাজনীতি ও নির্বাচন",
+          "title": "মনোবলে ধাক্কা, অনিশ্চয়তায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীরা",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-3ca8e19d",
+          "lang": "en",
+          "topic": "পরিবেশ ও জলবায়ু",
+          "title": "Would a ring road serve St Martin's and its residents?",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "dateBn": "৩০ ডিসেম্বর ২০২৬, বুধবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
           "title": "Bangladesh needs to make its regulations on sugary drinks work",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "dateBn": "২৪ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
-      "hash": "1244f3f6484107ed1dd82667",
-      "file": "data/2026-12-24.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-24T09:15:51.764Z",
-      "headlines": [
-        {
-          "id": "bn-42804d4e",
-          "lang": "bn",
-          "topic": "বাণিজ্য ও শিল্প",
-          "title": "একসময় আন্তর্জাতিক বাণিজ্যকেন্দ্র ছিল ৫০০ বছরের বাঘা হাট, বিক্রি হতো হাতি-ঘোড়া",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-a77ab56f",
-          "lang": "en",
-          "topic": "শক্তি ও বিদ্যুৎ",
-          "title": "A smart power grid can unlock Bangladesh's energy potential",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-781707df",
-          "lang": "bn",
-          "topic": "নবায়নযোগ্য শক্তি ও শিল্প",
-          "title": "গ্রিডে আবার পারমাণবিক বিদ্যুৎ সরবরাহ শুরু করেছে রূপপুর, পাওয়া যাবে কত মেগাওয়াট",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-18417be0",
-          "lang": "en",
-          "topic": "পরিবেশ ও জলবায়ু",
-          "title": "Development must not cost us our hills",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-a2edd27d",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "গাজায় ফেব্রুয়ারির মধ্যে আন্তর্জাতিক বাহিনী মোতায়েনের পরিকল্পনা",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-fa513864",
-          "lang": "en",
-          "topic": "ডিজিটাল অন্তর্ভুক্তি",
-          "title": "Can AI bridge the gap between the internet's dark population and meaningful connectivity?",
-          "source": "The Business Standard"
-        },
-        {
-          "id": "bn-53571acc",
-          "lang": "bn",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "বাঘা হাটে বছরে হাজার কোটি টাকার কারবার",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-172e69d3",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "Is the market ready to make room for women with skills?",
           "source": "The Daily Star"
         }
       ]
