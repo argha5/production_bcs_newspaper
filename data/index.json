@@ -1,10 +1,78 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:47:20.577Z",
-  "latestDate": "2026-12-31",
-  "latestHash": "9712f00fc4dffd5b1346c1c0",
+  "updatedAt": "2027-01-01T10:22:10.945Z",
+  "latestDate": "2027-01-01",
+  "latestHash": "1b82eaffdaa751c2a1da070a",
   "keepDays": 7,
   "editions": [
+    {
+      "date": "2027-01-01",
+      "dateBn": "১ জানুয়ারি ২০২৭, শুক্রবার",
+      "hash": "1b82eaffdaa751c2a1da070a",
+      "file": "data/2027-01-01.json",
+      "articleCount": 8,
+      "bengaliCount": 4,
+      "englishCount": 4,
+      "generatedAt": "2027-01-01T10:22:10.945Z",
+      "headlines": [
+        {
+          "id": "bn-f0c2250f",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "সীমান্তে হাসিনা: ভারত সব ডিম এক ঝুড়িতে রেখে বিপদ তৈরি করছে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-92f0fe17",
+          "lang": "en",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "We cannot chase economic glory while neglecting the informal sector",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-668a291c",
+          "lang": "bn",
+          "topic": "বাংলাদেশের অর্থনীতি",
+          "title": "অর্থনৈতিক প্রবৃদ্ধি ও সংস্কার নিয়ে প্রত্যাশা কি পূর্ণ হলো",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-27b52cbd",
+          "lang": "en",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "The geopolitical consequences of India’s Bangladesh policy",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-6c3933f1",
+          "lang": "bn",
+          "topic": "রাজনীতি ও শাসন",
+          "title": "যে ৫ চ্যালেঞ্জ ২০২৭ সালের রাজনীতির পথ ঠিক করে দেবে",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-a97adabe",
+          "lang": "en",
+          "topic": "লিঙ্গ ও মানবাধিকার",
+          "title": "End arbitrary limits on women's mobility",
+          "source": "The Daily Star"
+        },
+        {
+          "id": "bn-b947a09c",
+          "lang": "bn",
+          "topic": "আন্তর্জাতিক সম্পর্ক",
+          "title": "ইরাক ও ইরানে শাসক বদলে যে পরিণতি ডেকে এনেছে যুক্তরাষ্ট্র",
+          "source": "প্রথম আলো"
+        },
+        {
+          "id": "en-30fa3e66",
+          "lang": "en",
+          "topic": "সামাজিক সমস্যা",
+          "title": "Ten most harmful afflictions to get rid of in 2027",
+          "source": "The Daily Star"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "dateBn": "৩১ ডিসেম্বর ২০২৬, বৃহস্পতিবার",
@@ -409,74 +477,6 @@
           "lang": "en",
           "topic": "জনসেবা ও প্রশাসন",
           "title": "Bangladesh's Grievance Redress System needs a greater public reach",
-          "source": "The Daily Star"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "dateBn": "২৫ ডিসেম্বর ২০২৬, শুক্রবার",
-      "hash": "06023a3f11cdd57276c2d735",
-      "file": "data/2026-12-25.json",
-      "articleCount": 8,
-      "bengaliCount": 4,
-      "englishCount": 4,
-      "generatedAt": "2026-12-25T09:30:04.159Z",
-      "headlines": [
-        {
-          "id": "bn-0aeac39e",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "যুক্তরাষ্ট্রে জেলে বসেই ভারতীয়র প্রতারণা, বাদ যাননি ৯৩ বছর বয়সী নারীও",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-6f5dad93",
-          "lang": "en",
-          "topic": "আন্তর্জাতিক সম্পর্ক",
-          "title": "What is missing from Bangladesh’s Rohingya diplomacy?",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-5738f711",
-          "lang": "bn",
-          "topic": "আন্তর্জাতিক সম্পর্ক ও প্রতিরক্ষা",
-          "title": "চীনের কাছ থেকে যুদ্ধবিমান কেনার চুক্তি বাংলাদেশের সার্বভৌমত্ব রক্ষার নিদর্শন: রিজভী",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-024e91dc",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "To fight off the hackers, our banks need more than an off switch",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-f2d9ed17",
-          "lang": "bn",
-          "topic": "শিক্ষা ও কর্মসংস্থান",
-          "title": "দীর্ঘ শিক্ষাজীবন শেষে কর্মজীবনে প্রবেশের বিলম্ব ও এর অর্থনৈতিক প্রভাব",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-1ee2e568",
-          "lang": "en",
-          "topic": "বাংলাদেশের অর্থনীতি",
-          "title": "We cannot fight poverty with outdated data",
-          "source": "The Daily Star"
-        },
-        {
-          "id": "bn-54074fa6",
-          "lang": "bn",
-          "topic": "প্রযুক্তি ও স্বাস্থ্য",
-          "title": "মানুষের দৃষ্টিশক্তি ফেরাতে প্রস্তুত নিউরালিংকের ব্লাইন্ডসাইট চিপ, কাজ করবে যেভাবে",
-          "source": "প্রথম আলো"
-        },
-        {
-          "id": "en-d95f5e71",
-          "lang": "en",
-          "topic": "স্বাস্থ্য ও জনস্বাস্থ্য",
-          "title": "Bangladesh needs to make its regulations on sugary drinks work",
           "source": "The Daily Star"
         }
       ]
